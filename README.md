@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:07111F,50:123B35,100:1BAB44&text=Bwire%20Boni&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Mobile%20%7C%20Full-Stack%20%7C%20AI&descAlignY=60&descSize=17" width="100%" alt="Bwire Boni profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:07111F,50:123B35,100:1BAB44&text=Bwire%20Boniphace&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Mobile%20%7C%20Full-Stack%20%7C%20AI&descAlignY=60&descSize=17" width="100%" alt="Bwire Boni profile banner" />
 
 <a href="https://github.com/bwireboni98">
   <img src="https://img.shields.io/badge/GitHub-bwireboni98-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
