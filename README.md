@@ -1,149 +1,114 @@
 
-<h1 align="center">Bwire Boni</h1>
+<div align="center">
 
-<h3 align="center">Software Developer · Mobile · Full-Stack · AI | Tanzania</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:07111F,50:123B35,100:1BAB44&text=Bwire%20Boni&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Mobile%20%7C%20Full-Stack%20%7C%20AI&descAlignY=60&descSize=17" width="100%" alt="Bwire Boni profile banner" />
 
-<p align="center">
-  <a href="https://github.com/bwireboni98">
-    <img src="https://img.shields.io/badge/GitHub-bwireboni98-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-  <img src="https://img.shields.io/badge/Software_Development-1BAB44?style=for-the-badge&logo=code" alt="Software Development" />
-  <img src="https://img.shields.io/badge/Tanzania-00A86B?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Tanzania" />
-</p>
+<a href="https://github.com/bwireboni98">
+  <img src="https://img.shields.io/badge/GitHub-bwireboni98-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
+<img src="https://img.shields.io/badge/Software%20Engineering-1BAB44?style=for-the-badge&logo=code&logoColor=white" alt="Software Engineering" />
+<img src="https://img.shields.io/badge/Tanzania-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Tanzania" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=1BAB44&center=true&vCenter=true&width=700&lines=Building+Real-World+Software;Flutter+%7C+Java+%7C+Web+Development;Learning+%E2%80%A2+Building+%E2%80%A2+Innovating" alt="Animated developer tagline" />
-</p>
+<br />
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=1BAB44&center=true&vCenter=true&width=720&lines=Engineering+reliable+digital+experiences;Building+with+purpose+and+precision;Mobile+%7C+Full-Stack+%7C+AI+%7C+Systems" alt="Developer tagline animation" />
 
-## ⚡ Currently Exploring
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" alt="Artificial Intelligence" />
-  <img src="https://img.shields.io/badge/Cloud_Computing-232F3E?style=for-the-badge&logo=icloud&logoColor=white" alt="Cloud Computing" />
-  <img src="https://img.shields.io/badge/Cybersecurity-1BAB44?style=for-the-badge&logo=security&logoColor=white" alt="Cybersecurity" />
-  <img src="https://img.shields.io/badge/Modern_Software_Architecture-007ACC?style=for-the-badge&logo=architecture&logoColor=white" alt="Software Architecture" />
-</p>
+</div>
 
 ---
 
-## 👨‍💻 About
+## About
 
-I'm a Software Developer passionate about architecting and building practical, scalable, secure, and user-focused digital solutions.
+I’m a software developer focused on designing and building **practical, reliable, secure, and user-centered digital solutions**.
 
-My work revolves around turning complex challenges into elegant software experiences. I enjoy exploring modern technologies, designing efficient systems, and continuously refining my approach to engineering.
+I enjoy turning complex requirements into clean, maintainable software—combining thoughtful engineering, modern technologies, and purposeful design. My interests span mobile and full-stack development, backend systems, artificial intelligence, and software architecture.
 
-I believe creativity, analytical thinking, and technical discipline are essential to building software that delivers real value. I'm particularly interested in the intersection of mobile development, full-stack engineering, artificial intelligence, and intelligent automation.
+I value code that is easy to understand, systems that are built to scale, and technology that solves meaningful problems.
 
-I'm a builder at heart — someone who enjoys understanding how systems work, experimenting with new ideas, and bringing those ideas to life through code.
+> **Build with purpose. Engineer with clarity. Deliver with impact.**
 
-**My engineering philosophy is simple:** build with purpose, design with clarity, and engineer for the future.
+## Core Technologies
 
-### 🌍 Beyond the Terminal
+<div align="center">
 
-- 🧠 Exploring emerging technologies and innovative ideas
-- 📚 Continuous learning and technical growth
-- 💡 Creative problem-solving and system design
-- 🌐 Interested in how technology can transform everyday experiences
+### Languages
 
-I believe in building software that is:
+<img src="https://skillicons.dev/icons?i=java,dart,php,js,python,c,html,css&theme=dark" alt="Programming languages" />
 
-- **Scalable** — designed to grow
-- **Secure** — built with trust in mind
-- **Efficient** — optimized for performance
-- **Elegant** — simple, maintainable, and purposeful
-- **Future-ready** — adaptable to changing technology
+### Frameworks & Development
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=1BAB44&center=true&vCenter=true&width=650&lines=Always+Learning.+Always+Improving.;Turning+Ideas+Into+Technology.;Build+With+Purpose.+Engineer+With+Passion" alt="Animated motto" />
-</p>
+<img src="https://skillicons.dev/icons?i=flutter,nodejs,bootstrap&theme=dark" alt="Frameworks and development tools" />
 
-> "Great engineering is the art of turning complexity into simplicity."
+### Backend & Data
 
----
+<img src="https://skillicons.dev/icons?i=mysql,supabase&theme=dark" alt="Backend and databases" />
 
-## 📊 GitHub Stats
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux&theme=dark" alt="Tools and platforms" />
+
+</div>
+
+## Engineering Interests
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=bwireboni98&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=bwireboni98&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://img.shields.io/badge/Mobile_Engineering-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Mobile Engineering" />
+  <img src="https://img.shields.io/badge/Full--Stack_Development-1BAB44?style=flat-square&logo=code&logoColor=white" alt="Full Stack Development" />
+  <img src="https://img.shields.io/badge/AI_Integration-6E40C9?style=flat-square&logo=openai&logoColor=white" alt="AI Integration" />
+  <img src="https://img.shields.io/badge/API_Engineering-0D9488?style=flat-square&logo=fastapi&logoColor=white" alt="API Engineering" />
+  <img src="https://img.shields.io/badge/Cloud_Technologies-334155?style=flat-square&logo=icloud&logoColor=white" alt="Cloud Technologies" />
+  <img src="https://img.shields.io/badge/Application_Security-B91C1C?style=flat-square&logo=security&logoColor=white" alt="Application Security" />
+  <img src="https://img.shields.io/badge/Software_Architecture-475569?style=flat-square&logo=architecture&logoColor=white" alt="Software Architecture" />
 </p>
 
-<p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bwireboni98&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-</p>
+## GitHub Overview
 
----
+<div align="center">
 
-## ⚙️ Tech Stack
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bwireboni98&show_icons=true&hide_title=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" />
 
-**Languages**
+<img height="165" src="https://streak-stats.demolab.com?user=bwireboni98&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,dart,php,js,python,c,html,css" alt="Java, Dart, PHP, JavaScript, Python, C, HTML and CSS" />
-</p>
+<br />
 
-**Frameworks & Development**
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bwireboni98&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Most used languages" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,nodejs,bootstrap" alt="Flutter, Node.js and Bootstrap" />
-</p>
+</div>
 
-**Backend & Databases**
+## Contribution Activity
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,supabase" alt="MySQL and Supabase" />
-</p>
+<div align="center">
 
-**Tools & Platforms**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bwireboni98&bg_color=00000000&color=1BAB44&line=1BAB44&point=8BDFC0&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux" alt="Git, GitHub, VS Code, Android Studio and Linux" />
-</p>
+</div>
 
-**Areas of Interest**
+## Profile Achievements
 
-<p>
-  <img src="https://img.shields.io/badge/AI_Integration-412991?style=flat-square&logo=openai" alt="AI Integration" />
-  <img src="https://img.shields.io/badge/API_Development-009688?style=flat-square&logo=fastapi" alt="API Development" />
-  <img src="https://img.shields.io/badge/Software_Security-1BAB44?style=flat-square&logo=shield" alt="Software Security" />
-  <img src="https://img.shields.io/badge/Cloud_Technologies-232F3E?style=flat-square&logo=icloud" alt="Cloud Technologies" />
-</p>
+<div align="center">
 
----
+<img src="https://github-profile-trophy.vercel.app/?username=bwireboni98&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub profile achievements" />
 
-## 🏆 GitHub Achievements
+</div>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bwireboni98&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" alt="GitHub profile trophies" />
-</p>
+## Connect
 
----
+<div align="center">
 
-## 📈 Contribution Activity
+<a href="https://github.com/bwireboni98">
+  <img src="https://img.shields.io/badge/GitHub-Explore_my_profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+</a>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bwireboni98&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
-</p>
+<a href="mailto:bwireboni98@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get_in_touch-1BAB44?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
----
+<br /><br />
 
-## 🤝 Connect With Me
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:1BAB44,100:07111F" width="100%" alt="Green footer banner" />
 
-<p align="center">
-  <a href="https://github.com/bwireboni98">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-  <a href="mailto:bwireboni98@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+**Designed by Bwire**
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1BAB44&height=120&section=footer" alt="Green wave footer" />
-</p>
+<sub>Always learning. Always improving. Always building.</sub>
 
-<p align="center">
-  <b>Designed by Bwire | Always Learning. Always Building.</b>
-</p>
+</div>
