@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:07111F,50:123B35,100:1BAB44&text=Bwire%20Boni&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Software%20Developer%20%7C%20Mobile%20%7C%20Full-Stack%20%7C%20AI&descAlignY=60&descSize=17" width="100%" alt="Bwire Boni profile banner" />
@@ -32,19 +31,15 @@ I value code that is easy to understand, systems that are built to scale, and te
 <div align="center">
 
 ### Languages
-
 <img src="https://skillicons.dev/icons?i=java,dart,php,js,python,c,html,css&theme=dark" alt="Programming languages" />
 
 ### Frameworks & Development
-
 <img src="https://skillicons.dev/icons?i=flutter,nodejs,bootstrap&theme=dark" alt="Frameworks and development tools" />
 
 ### Backend & Data
-
 <img src="https://skillicons.dev/icons?i=mysql,supabase&theme=dark" alt="Backend and databases" />
 
 ### Tools & Platforms
-
 <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,linux&theme=dark" alt="Tools and platforms" />
 
 </div>
@@ -66,7 +61,6 @@ I value code that is easy to understand, systems that are built to scale, and te
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=bwireboni98&show_icons=true&hide_title=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub profile statistics" />
-
 <img height="165" src="https://streak-stats.demolab.com?user=bwireboni98&theme=transparent&hide_border=true" alt="GitHub contribution streak" />
 
 <br />
@@ -79,7 +73,7 @@ I value code that is easy to understand, systems that are built to scale, and te
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bwireboni98&bg_color=00000000&color=1BAB44&line=1BAB44&point=8BDFC0&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bwireboni98&bg_color=00000000&color=1BAB44&line=1BAB44&point=8BDFC0&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 </div>
 
@@ -87,7 +81,7 @@ I value code that is easy to understand, systems that are built to scale, and te
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=bwireboni98&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub profile achievements" />
+<img src="https://gitshine.com/trophy?username=bwireboni98&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub profile achievements" />
 
 </div>
 
@@ -98,7 +92,6 @@ I value code that is easy to understand, systems that are built to scale, and te
 <a href="https://github.com/bwireboni98">
   <img src="https://img.shields.io/badge/GitHub-Explore_my_profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
-
 <a href="mailto:bwireboni98@gmail.com">
   <img src="https://img.shields.io/badge/Email-Get_in_touch-1BAB44?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
@@ -107,8 +100,7 @@ I value code that is easy to understand, systems that are built to scale, and te
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:1BAB44,100:07111F" width="100%" alt="Green footer banner" />
 
-**Designed by Bwire**
-
+**Designed by Bwire**  
 <sub>Always learning. Always improving. Always building.</sub>
 
 </div>
