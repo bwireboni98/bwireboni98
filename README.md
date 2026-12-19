@@ -66,11 +66,6 @@
 
 <div align="center">
 
-<!-- Activity graph: current project-hosted Cloudflare Workers endpoint -->
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bwireboni98&theme=github-compact&bg_color=09090B&color=38BDF8&line=38BDF8&point=C084FC&area=true&area_color=38BDF8&hide_border=true&custom_title=Commit%20%26%20Contribution%20Pulse&height=300" width="100%" alt="GitHub activity graph" />
-
-<br /><br />
-
 <!-- Animated contribution graph -->
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution graph" />
 
