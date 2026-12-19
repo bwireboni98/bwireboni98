@@ -1,97 +1,86 @@
 <div align="center">
 
-<!-- Minimalist Editorial Header -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=160&color=0:09090B,50:18181B,100:09090B&text=BWIRE%20BONIPHACE&fontColor=FAFAFA&fontSize=42&fontAlignY=44&desc=MOBILE%20%C2%B7%20FULL-STACK%20%C2%B7%20APPLIED%20AI&descAlignY=68&descSize=13&stroke=27272A&strokeWidth=2" />
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=160&color=0:09090B,50:18181B,100:09090B&text=BWIRE%20BONIPHACE&fontColor=FAFAFA&fontSize=42&fontAlignY=44&desc=MOBILE%20%C2%B7%20FULL-STACK%20%C2%B7%20APPLIED%20AI&descAlignY=68&descSize=13" width="100%" alt="Bwire Boniphace" />
-</picture>
-
-<br />
-
-<!-- Animated Status & Social Strip -->
 <a href="https://github.com/bwireboni98">
-  <img src="https://img.shields.io/badge/GITHUB-bwireboni98-09090B?style=for-the-badge&logo=github&logoColor=F4F4F5&labelColor=18181B" alt="GitHub" />
+  <img src="https://github.com/bwireboni98.png" width="120" height="120" alt="Bwire Boniphace" />
 </a>
-<a href="https://www.linkedin.com/in/bwire-boniphace-147254428">
-  <img src="https://img.shields.io/badge/LINKEDIN-Bwire_Boniphace-09090B?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=18181B" alt="LinkedIn" />
-</a>
-<a href="mailto:bwireboni98@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-bwireboni98%40gmail.com-09090B?style=for-the-badge&logo=protonmail&logoColor=C084FC&labelColor=18181B" alt="Email" />
-</a>
-<img src="https://img.shields.io/badge/BASE-Arusha%2C%20TZ-09090B?style=for-the-badge&logo=mapbox&logoColor=FBBF24&labelColor=18181B" alt="Arusha, Tanzania" />
+
+# Bwire Boniphace
+
+**Mobile Developer · Full-Stack · Applied AI** &nbsp;|&nbsp; 🇹🇿
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bwire_Boniphace-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bwire-boniphace-147254428)
+[![Email](https://img.shields.io/badge/Email-bwireboni98%40gmail.com-D85A30?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bwireboni98@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-bwireboni98-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bwireboni98)
+
+![Profile views](https://komarev.com/ghpvc/?username=bwireboni98&color=38BDF8)
+
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="20" align="center" /> *Always learning. Always improving. Always shipping.*
 
 </div>
 
 ---
 
-### `01` — Positioning
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1faf0/512.gif" width="22" align="center" alt="🫰" /> About
 
-**Bwire Boniphace** builds resilient software from **Arusha, Tanzania**—spanning offline-first mobile apps, retrieval-backed AI services, and relational web systems. Focused on deterministic local state, clean API boundaries, and interfaces that stay fast under real constraints.
+Mobile and full-stack developer building resilient software from **Arusha, Tanzania**. I design offline-first applications, retrieval-backed AI services, and relational web systems that remain useful under real-world constraints.
 
-| Pillar | Architecture | Primary Tools |
-| :--- | :--- | :--- |
-| **Offline Mobile** | Local-first ledgers, sync-safe models, cross-platform builds | `Flutter` `Dart` `SQLite` |
-| **Backend & APIs** | Typed endpoints, auth & role boundaries, relational schemas | `Python` `FastAPI` `PHP` `PostgreSQL` `MySQL` |
-| **Applied AI** | Document chunking, grounded retrieval, API-first inference | `Python` `FastAPI` `JavaScript` |
-| **Web Systems** | Operational portals, booking flows, responsive UI | `HTML` `CSS` `JavaScript` `TypeScript` |
+My strongest skill is turning complex requirements into simple, reliable products: from **local-first mobile state** and **clean API boundaries** to **grounded AI workflows** and **responsive operational interfaces**.
+
+By day <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2600_fe0f/512.gif" alt="☀️" width="20" align="center" />, I focus on architecture, implementation, and predictable user experiences. By night <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31b/512.gif" alt="🌛" width="20" align="center" />, I refine ideas, experiment with new tools, and build projects that solve practical problems.
+
+**I build for:** &nbsp; `Reliability` &nbsp;·&nbsp; `Determinism` &nbsp;·&nbsp; `Offline-first` &nbsp;·&nbsp; `Real impact`
 
 ---
 
-### `02` — Stack & Animated Icons
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" alt="⚡" width="22" align="center" /> Currently digging into
+
+![Flutter](https://img.shields.io/badge/Flutter-building-FAEEDA?style=flat&logo=flutter&labelColor=38BDF8&color=FAEEDA&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-building-FAEEDA?style=flat&logo=fastapi&labelColor=009688&color=FAEEDA&logoColor=white)
+![Applied AI](https://img.shields.io/badge/Applied_AI-exploring-FAEEDA?style=flat&labelColor=8B5CF6&color=FAEEDA)
+![Docker](https://img.shields.io/badge/Docker-learning-FAEEDA?style=flat&logo=docker&labelColor=2496ED&color=FAEEDA&logoColor=white)
+
+---
+
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.gif" alt="🌍" width="22" align="center" /> Outside the terminal
+
+| | |
+|:---:|---|
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.gif" alt="💡" width="32" /> | **Experimenting** with ideas that turn constraints into practical products. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" alt="🎓" width="32" /> | **Learning** across mobile engineering, backend systems, and applied AI. |
+| <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4bb/512.gif" alt="💻" width="32" /> | **Contributing** to software that feels fast, clear, and dependable. |
+
+---
+
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ca/512.gif" alt="📊" width="22" align="center" /> GitHub Activity
 
 <div align="center">
 
-<!-- Animated Tech Stack -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Flutter+%7C+Dart;Python+%7C+FastAPI;PHP+%7C+MySQL;PostgreSQL+%7C+Docker" alt="Animated technology stack" />
+<img src="https://streak-stats.demolab.com?user=bwireboni98&theme=dark&hide_border=true&background=09090B&ring=38BDF8&fire=C084FC&currStreakLabel=F4F4F5&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A" height="165" alt="GitHub streak" />
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=bwireboni98&theme=dark&layout=compact&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
 
-<br /><br />
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,php,ts,js,postgres,mysql,sqlite,docker,git,github,linux,c,cpp&perline=8&theme=dark" alt="Technology icons" />
-</a>
-
-</div>
-
-<details>
-<summary><b>Full 24-Repo Language Telemetry (includes private repositories; names omitted)</b></summary>
 <br />
 
-`C` · `C++` · `Dart` · `Java` · `JavaScript` · `Kotlin` · `Objective-C` · `PHP` · `PL/pgSQL` · `PowerShell` · `Python` · `Shell` · `Swift` · `TypeScript` · `VBScript` · `HTML` · `CSS` · `Blade` · `Batchfile` · `CMake` · `Dockerfile`
-
-</details>
-
----
-
-### `03` — Git Activity & Trophies
-
-<div align="center">
-
-<!-- Animated contribution graph -->
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution graph" />
 
-<br /><br />
-
-<!-- Trophy service is a static card; this maintained mirror serves the same data -->
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://trophy.ryglcloud.net/?username=bwireboni98&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub trophies" />
-</a>
-
-<br /><br />
-
-<!-- Streak & Language Telemetry -->
-<img src="https://streak-stats.demolab.com?user=bwireboni98&background=09090B&border=27272A&ring=38BDF8&fire=C084FC&currStreakLabel=F4F4F5&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A&hide_border=false" height="160" alt="Streak" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bwireboni98&layout=donut&bg_color=09090B&border=27272A&text_color=E4E4E7&title_color=FAFAFA&langs_count=6" height="160" alt="Top languages donut" />
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:38BDF8,50:C084FC,100:FBBF24" width="100%" alt="Accent divider" />
-
 </div>
+
+---
+
+### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2699_fe0f/512.gif" alt="⚙" width="22" align="center" /> Tech Stack
+
+| | |
+|---|---|
+| **Languages** | ![Dart](https://img.shields.io/badge/Dart-E6F1FB?style=flat&logo=dart&logoColor=0175C2) ![Python](https://img.shields.io/badge/Python-E6F1FB?style=flat&logo=python&logoColor=3776AB) ![PHP](https://img.shields.io/badge/PHP-E6F1FB?style=flat&logo=php&logoColor=777BB4) ![JavaScript](https://img.shields.io/badge/JavaScript-E6F1FB?style=flat&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-E6F1FB?style=flat&logo=typescript&logoColor=3178C6) ![C](https://img.shields.io/badge/C-E6F1FB?style=flat&logo=c&logoColor=A8B9CC) ![C++](https://img.shields.io/badge/C++-E6F1FB?style=flat&logo=cplusplus&logoColor=00599C) |
+| **Mobile & Web** | ![Flutter](https://img.shields.io/badge/Flutter-EEEDFE?style=flat&logo=flutter&logoColor=02569B) ![HTML](https://img.shields.io/badge/HTML-FAECE7?style=flat&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-FAECE7?style=flat&logo=css&logoColor=663399) |
+| **Backend & APIs** | ![FastAPI](https://img.shields.io/badge/FastAPI-E1F5EE?style=flat&logo=fastapi&logoColor=009688) ![REST API](https://img.shields.io/badge/REST_API-E1F5EE?style=flat&logo=swagger&logoColor=85EA2D) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-F1EFE8?style=flat&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-F1EFE8?style=flat&logo=mysql&logoColor=4479A1) ![SQLite](https://img.shields.io/badge/SQLite-F1EFE8?style=flat&logo=sqlite&logoColor=003B57) |
+| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-E1F5EE?style=flat&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-E1F5EE?style=flat&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-E1F5EE?style=flat&logo=github&logoColor=181717) ![Linux](https://img.shields.io/badge/Linux-E1F5EE?style=flat&logo=linux&logoColor=FCC624) |
+| **Fields** | ![Offline-first](https://img.shields.io/badge/Offline_first-FAEEDA?style=flat&logoColor=854F0B) ![Applied AI](https://img.shields.io/badge/Applied_AI-FAEEDA?style=flat&logoColor=854F0B) ![Retrieval](https://img.shields.io/badge/Retrieval-FAEEDA?style=flat&logoColor=854F0B) |
 
 ---
 
 <div align="center">
 
-<sub><a href="mailto:bwireboni98@gmail.com">bwireboni98@gmail.com</a> · <a href="https://www.linkedin.com/in/bwire-boniphace-147254428">LinkedIn</a> · <a href="https://github.com/bwireboni98">GitHub</a></sub>
+ <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4ac/512.gif" alt="💬" width="20" align="center" /> *“Build with discipline. Improve with curiosity.”*
 
 </div>
