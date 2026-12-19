@@ -20,11 +20,6 @@
 </a>
 <img src="https://img.shields.io/badge/BASE-Arusha%2C%20TZ-09090B?style=for-the-badge&logo=mapbox&logoColor=FBBF24&labelColor=18181B" alt="Arusha, Tanzania" />
 
-<br /><br />
-
-<!-- Animated Contribution Snake (primary centerpiece) -->
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
-
 </div>
 
 ---
@@ -71,13 +66,20 @@
 
 <div align="center">
 
-<!-- Animated Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bwireboni98&theme=github-compact&bg_color=09090B&color=38BDF8&line=38BDF8&point=C084FC&area=true&area_color=38BDF8&hide_border=true&custom_title=Commit%20%26%20Contribution%20Pulse&height=300" width="100%" alt="Animated GitHub activity graph" />
+<!-- Activity graph: current project-hosted Cloudflare Workers endpoint -->
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bwireboni98&theme=github-compact&bg_color=09090B&color=38BDF8&line=38BDF8&point=C084FC&area=true&area_color=38BDF8&hide_border=true&custom_title=Commit%20%26%20Contribution%20Pulse&height=300" width="100%" alt="GitHub activity graph" />
 
 <br /><br />
 
-<!-- Animated Trophies Strip -->
-<img src="https://github-profile-trophy.vercel.app/?username=bwireboni98&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub trophies" />
+<!-- Animated contribution graph -->
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution graph" />
+
+<br /><br />
+
+<!-- Trophy service is a static card; this maintained mirror serves the same data -->
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://trophy.ryglcloud.net/?username=bwireboni98&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub trophies" />
+</a>
 
 <br /><br />
 
@@ -87,8 +89,6 @@
 
 <br /><br />
 
-<!-- Animated Commit Skyline / Isometric Graph (requires GitHub Action if self-hosted) -->
-<img src="https://raw.githubusercontent.com/bwireboni98/bwireboni98/output/github-contribution-grid-snake-dark.svg" width="0" height="0" alt="" />
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:38BDF8,50:C084FC,100:FBBF24" width="100%" alt="Accent divider" />
 
 </div>
