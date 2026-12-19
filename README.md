@@ -1,103 +1,139 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:081422,35:102E32,70:12624F,100:22C55E&text=Bwire%20Boniphace&fontColor=F8FAFC&fontSize=54&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%E2%80%A2%20MOBILE%20%E2%80%A2%20FULL-STACK%20%E2%80%A2%20AI&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Bwire Boniphace — software developer" />
+<!-- Animated Waving Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:07111F,45:0F766E,100:1BAB44&text=Bwire%20Boniphace&fontColor=FFFFFF&fontSize=48&fontAlignY=37&desc=Mobile%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Backend%20%E2%80%A2%20AI%20Engineer&descAlignY=61&descSize=17&animation=twinkling" width="100%" alt="Bwire Boniphace — Software Developer" />
 
-<a href="https://github.com/bwireboni98"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=43E6A3&center=true&vCenter=true&width=720&height=42&lines=Turning+ideas+into+useful+software;Crafting+mobile+and+web+experiences;Building+practical+AI+and+backend+systems" alt="Animated developer tagline" /></a>
+<!-- Animated Typing Tagline -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=850&color=1BAB44&center=true&vCenter=true&width=760&lines=Building+resilient+software+for+real+problems;Offline-First+Mobile+%7C+APIs+%7C+RAG+%26+AI;Arusha%2C+Tanzania+%F0%9F%87%B9%F0%9F%87%BF+%E2%80%A2+Shipping+Clean+Systems" alt="Typing SVG" />
+</a>
+
+<br /><br />
+
+<!-- Animated / Social Badges -->
+<a href="https://github.com/bwireboni98">
+  <img src="https://img.shields.io/badge/GitHub-bwireboni98-07111F?style=for-the-badge&logo=github&logoColor=1BAB44" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/bwire-boniphace-147254428">
+  <img src="https://img.shields.io/badge/LinkedIn-Bwire_Boniphace-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:bwireboni98@gmail.com">
+  <img src="https://img.shields.io/badge/Email-bwireboni98%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<img src="https://img.shields.io/badge/Location-Arusha%2C%20Tanzania-1BAB44?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Arusha, Tanzania" />
 
 <br />
 
-<a href="mailto:bwireboni98@gmail.com"><img src="https://img.shields.io/badge/LET'S_BUILD-Contact_me-112B2B?style=for-the-badge&logo=minutemailer&logoColor=43E6A3" alt="Contact me" /></a>
-<a href="https://www.linkedin.com/in/bwire-boniphace-147254428"><img src="https://img.shields.io/badge/LINKEDIN-Connect-112B2B?style=for-the-badge&logo=linkedin&logoColor=43E6A3" alt="LinkedIn" /></a>
-<a href="https://github.com/bwireboni98"><img src="https://img.shields.io/badge/LOCATION-ARUSHA%2C_TZ-112B2B?style=for-the-badge&logo=googlemaps&logoColor=43E6A3" alt="Arusha, Tanzania" /></a>
+<!-- Animated Profile Views & Followers -->
+<img src="https://komarev.com/ghpvc/?username=bwireboni98&label=PROFILE%20VIEWS&color=1BAB44&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/bwireboni98?label=FOLLOWERS&color=0F766E&style=flat-square" alt="GitHub followers" />
 
 </div>
 
 ---
 
-## ✦ About
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26" alt="Waving hand" /> About Me
 
-I’m **Bwire Boniphace**, a software developer based in **Arusha, Tanzania**. I design and build practical products across **mobile, web, backend, and AI**—from offline-first Flutter apps to APIs and data-driven applications.
+I’m **Bwire Boniphace**, a software developer based in **Arusha, Tanzania**. I engineer practical, maintainable digital products across **mobile, web, backend APIs, and applied AI**—ranging from offline-first Flutter apps to retrieval-backed assistants and role-based web platforms.
 
-My approach is simple: understand the problem, keep the experience clear, and build software that is useful and maintainable.
+> *"Good software disappears behind clarity, reliability, and speed."*
 
-## ⌘ Technology
+---
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,php,laravel,js,ts,react,html,css,mysql,postgres,sqlite,git,github,docker,linux&perline=9&theme=dark" alt="Flutter, Dart, Python, FastAPI, PHP, Laravel, JavaScript, TypeScript, React, HTML, CSS, MySQL, PostgreSQL, SQLite, Git, GitHub, Docker, Linux" />
-
-</div>
-
-### Languages detected across my repositories
-
-GitHub detects the following across **all 24 repositories owned by this account**, including private repositories. This summarizes the language footprint without exposing private repository names or code.
-
-| Programming & scripting | Web & templating | Build & automation formats |
-| --- | --- | --- |
-| C · C++ · Dart · Java · JavaScript · Kotlin · Objective-C · PHP · PL/pgSQL · PowerShell · Python · Shell · Swift · TypeScript · VBScript | HTML · CSS · Blade | Batchfile · CMake · Dockerfile |
-
-**Data & tools:** Flutter · FastAPI · SQLite · PostgreSQL · MySQL · Git · GitHub
-
-## ⟡ Selected Work
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="24" alt="Gear" /> What I Build
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<h3>💸 OpenBudget</h3>
-<p>An offline-first personal finance tracker for Android and iOS, built around a local ledger.</p>
-<p><sub>Flutter · Dart · SQLite</sub></p>
-<a href="https://github.com/bwireboni98/OpenBudget"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-OpenBudget-123B35?style=for-the-badge&logo=github&logoColor=43E6A3" alt="Explore OpenBudget" /></a>
-</td>
-<td width="50%" valign="top">
-<h3>✧ Discky Model</h3>
-<p>A closed-domain AI assistant with document ingestion, retrieval, and a web API.</p>
-<p><sub>Python · FastAPI · JavaScript</sub></p>
-<a href="https://github.com/bwireboni98/Discky_Model"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-Discky_Model-123B35?style=for-the-badge&logo=github&logoColor=43E6A3" alt="Explore Discky Model" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>◉ Gym Booking</h3>
-<p>A role-based class booking workflow for members, trainers, and administrators.</p>
-<p><sub>PHP · MySQL · HTML · CSS · JavaScript</sub></p>
-<a href="https://github.com/bwireboni98/gym-booking"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-Gym_Booking-123B35?style=for-the-badge&logo=github&logoColor=43E6A3" alt="Explore Gym Booking" /></a>
-</td>
-<td width="50%" valign="top">
-<h3>◈ Portfolio</h3>
-<p>A personal portfolio site for presenting projects and development interests.</p>
-<p><sub>HTML · CSS</sub></p>
-<a href="https://github.com/bwireboni98/portfolio"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-Portfolio-123B35?style=for-the-badge&logo=github&logoColor=43E6A3" alt="Explore portfolio" /></a>
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📱 Mobile Engineering</h3>
+      Offline-first <b>Flutter &amp; Dart</b> apps with local relational storage, clean state flows, and Android/iOS delivery.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Backend &amp; APIs</h3>
+      Structured services and data layers using <b>Python</b>, <b>FastAPI</b>, <b>PHP</b>, and relational databases.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Applied AI &amp; RAG</h3>
+      Document-grounded assistants with ingestion pipelines, retrieval workflows, and API-first interfaces.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 Web Systems</h3>
+      Responsive frontends, interactive dashboards, and role-based operational workflows.
+    </td>
+  </tr>
 </table>
 
-## ⌁ GitHub in Motion
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="24" alt="Rocket" /> Selected Projects
+
+| Project | Summary | Stack |
+| :--- | :--- | :--- |
+| **[OpenBudget](https://github.com/bwireboni98/OpenBudget)** | Offline-first personal finance tracker for Android &amp; iOS powered by a local ledger. | `Flutter` `Dart` `SQLite` |
+| **[Discky Model](https://github.com/bwireboni98/Discky_Model)** | Closed-domain AI assistant with document ingestion, retrieval, and a web API. | `Python` `FastAPI` `JavaScript` |
+| **[Gym Booking](https://github.com/bwireboni98/gym-booking)** | Role-based class booking platform for members, trainers, and administrators. | `PHP` `MySQL` `HTML/CSS/JS` |
+| **[Portfolio Site](https://github.com/bwireboni98/portfolio)** | Personal showcase highlighting shipped projects and engineering interests. | `HTML` `CSS` |
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="24" alt="Laptop" /> Languages &amp; Stack
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bwireboni98&bg_color=081422&color=43E6A3&line=22C55E&point=F8FAFC&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Animated GitHub contribution activity graph" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=bwireboni98&show_icons=true&hide_title=true&theme=transparent&hide_border=true&rank_icon=github&include_all_commits=true&title_color=43E6A3&icon_color=43E6A3" alt="GitHub profile statistics" />
-<img height="170" src="https://streak-stats.demolab.com?user=bwireboni98&theme=transparent&hide_border=true&ring=43E6A3&fire=22C55E&currStreakLabel=43E6A3" alt="GitHub contribution streak" />
-
-<br />
-
-<img src="https://github-profile-trophy.vercel.app/?username=bwireboni98&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub profile trophies" />
+<!-- Animated Skill Icons Strip (skillicons.dev) -->
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,php,js,ts,html,css,sqlite,postgres,mysql,git,github,docker,linux&perline=8&theme=dark" alt="Core stack icons" />
+</a>
 
 </div>
 
-## ↗ Find me
+<details>
+<summary><b>Account-Wide Language Detection (24 repositories, including private)</b></summary>
+<br />
+
+- **Programming &amp; scripting:** `C` · `C++` · `Dart` · `Java` · `JavaScript` · `Kotlin` · `Objective-C` · `PHP` · `PL/pgSQL` · `PowerShell` · `Python` · `Shell` · `Swift` · `TypeScript` · `VBScript`
+- **Web &amp; templating:** `HTML` · `CSS` · `Blade`
+- **Build &amp; automation:** `Batchfile` · `CMake` · `Dockerfile`
+
+<sub>Reflects GitHub's language detection across all 24 owned repositories; private repository names and source code remain private.</sub>
+
+</details>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Chart%20Increasing.png" width="24" alt="Chart" /> GitHub Activity &amp; Metrics
 
 <div align="center">
 
-<a href="https://github.com/bwireboni98"><img src="https://img.shields.io/badge/GitHub-bwireboni98-0B1724?style=for-the-badge&logo=github&logoColor=43E6A3" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/bwire-boniphace-147254428"><img src="https://img.shields.io/badge/LinkedIn-Bwire_Boniphace-0B1724?style=for-the-badge&logo=linkedin&logoColor=43E6A3" alt="LinkedIn" /></a>
-<a href="mailto:bwireboni98@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-0B1724?style=for-the-badge&logo=gmail&logoColor=43E6A3" alt="Email" /></a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bwireboni98&bg_color=07111F&color=1BAB44&line=1BAB44&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
 
 <br /><br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:22C55E,45:12624F,100:081422&animation=fadeIn" width="100%" alt="Animated green profile footer" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bwireboni98&show_icons=true&hide_title=true&bg_color=07111F&text_color=E5E7EB&icon_color=1BAB44&title_color=FFFFFF&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=bwireboni98&background=07111F&ring=1BAB44&fire=22C55E&currStreakLabel=1BAB44&sideNums=FFFFFF&sideLabels=CBD5E1&dates=94A3B8&hide_border=true" alt="GitHub streak" />
 
-<sub>Thoughtful software. Practical impact. Always building.</sub>
+<br />
+
+<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bwireboni98&layout=compact&bg_color=07111F&text_color=E5E7EB&title_color=FFFFFF&hide_border=true&langs_count=8" alt="Top languages" />
+
+</div>
+
+---
+
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" width="24" alt="Connect" /> Connect
+
+| Channel | Destination |
+| :--- | :--- |
+| **Email** | [bwireboni98@gmail.com](mailto:bwireboni98@gmail.com) |
+| **LinkedIn** | [linkedin.com/in/bwire-boniphace-147254428](https://www.linkedin.com/in/bwire-boniphace-147254428) |
+| **GitHub** | [github.com/bwireboni98](https://github.com/bwireboni98) |
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:1BAB44,55:0F766E,100:07111F" width="100%" alt="Footer wave" />
+
+<sub>Always learning. Always improving. Always shipping.</sub>
 
 </div>
