@@ -42,22 +42,17 @@
 
 ---
 
-### `02` — Selected Work
-
-- **[OpenBudget](https://github.com/bwireboni98/OpenBudget)** — Offline-first personal finance tracker for Android & iOS anchored on a local SQLite ledger.
-- **[Discky Model](https://github.com/bwireboni98/Discky_Model)** — Closed-domain AI assistant combining document ingestion, retrieval, and a FastAPI/JS interface.
-- **[Gym Booking](https://github.com/bwireboni98/gym-booking)** — Role-based scheduling platform for members, trainers, and admins backed by PHP & MySQL.
-- **[Portfolio](https://github.com/bwireboni98/portfolio)** — Minimalist showcase of shipped systems and engineering notes.
-
----
-
-### `03` — Stack & Animated Icons
+### `02` — Stack & Animated Icons
 
 <div align="center">
 
-<!-- Animated Devicon / Skillicons Matrix -->
+<!-- Animated Tech Stack -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Flutter+%7C+Dart;Python+%7C+FastAPI;PHP+%7C+MySQL;PostgreSQL+%7C+Docker" alt="Animated technology stack" />
+
+<br /><br />
+
 <a href="https://skillicons.dev">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=flutter,dart,python,fastapi,php,ts,js,postgres,mysql,sqlite,docker,git,github,linux,c,cpp&perline=8&theme=dark" alt="Animated tech stack" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,fastapi,php,ts,js,postgres,mysql,sqlite,docker,git,github,linux,c,cpp&perline=8&theme=dark" alt="Technology icons" />
 </a>
 
 </div>
@@ -72,12 +67,12 @@
 
 ---
 
-### `04` — Animated Git Graphs & Telemetry
+### `03` — Git Activity & Trophies
 
 <div align="center">
 
 <!-- Animated Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bwireboni98&bg_color=09090B&color=38BDF8&line=38BDF8&point=C084FC&area=true&area_color=38BDF8&hide_border=true&custom_title=Commit%20%26%20Contribution%20Pulse" width="100%" alt="Animated GitHub activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bwireboni98&theme=github-compact&bg_color=09090B&color=38BDF8&line=38BDF8&point=C084FC&area=true&area_color=38BDF8&hide_border=true&custom_title=Commit%20%26%20Contribution%20Pulse&height=300" width="100%" alt="Animated GitHub activity graph" />
 
 <br /><br />
 
